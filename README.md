@@ -45,7 +45,7 @@ documents. Using **advanced AI**, it generates clear and concise summaries that 
 
 ### 🎥 Videorecording
 
-<video width="640" height="360" src=" " controls preload>
+<video width="640" height="360" src="https://github.com/user-attachments/assets/02fb9bbb-75e1-4de7-b397-297e174a33cc" controls preload>
     Your browser does not support the video tag.
 </video>
 
